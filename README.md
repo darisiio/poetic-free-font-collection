@@ -6,27 +6,22 @@ A personal selection of fonts for graphic design, typography and visual experime
 
 ## The Collection
 
-![Font Collection Cover](images/cover.jpg)
+![Font Collection Cover](images/cover.png)
 
 ### 01. Miss Stanford
-
-![Miss Stanford](images/font-01.jpg)
+![Miss Stanford](images/font-01.png)
 
 ### 02. Inglesa Script
-
-![Inglesa Script](images/font-02.jpg)
+![Inglesa Script](images/font-02.png)
 
 ### 03. Palmeria
-
-![Palmeria](images/font-03.jpg)
+![Palmeria](images/font-03.png)
 
 ### 04. Lamar Pen
-
-![Lamar Pen](images/font-04.jpg)
+![Lamar Pen](images/font-04.png)
 
 ### 05. Jefferson
-
-![Jefferson](images/font-05.jpg)
+![Jefferson](images/font-05.png)
 
 ---
 
